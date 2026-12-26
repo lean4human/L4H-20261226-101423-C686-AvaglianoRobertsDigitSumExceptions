@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "650645862843eaf266b1421169cda46a334bd43387f3a8afd85a9c5fb2cf537f",
-      "source": {
-        "revision": "68f92467c1473982f1318797ecaa8b1296c583e5",
-        "path": "README.md",
-        "sha256": "a620cd6cf47debd9e40b0bd4d0715bafc8593d3367e1c5ed4b8ce8ff3fd053b4",
-        "authors": [
-          "Guido Avagliano",
-          "Paul G Roberts"
-        ],
-        "locator": "Guido Avagliano, OEIS A401001, revision eighteen, lines two through eight, initial list and Roberts’s bound for a possible eighteenth term.",
-        "prior_credit": "Guido Avagliano listed the exceptions and gave the initial search bound. Paul G Roberts extended the search in October 2026."
-      },
       "reading": {
         "en": {
           "statement": "The positive exceptions $k\\le 10^7$ are exactly the following seventeen integers.\n\n$$\\begin{gathered}1,2,3,4,8,16,64,114,190,204,\\\\294,366,378,390,554,1470,1650.\\end{gathered}$$",
@@ -36,7 +23,44 @@
           "title": "一千万以内在允许的进制下数位和都不是素数的十七个数",
           "value": "对于没有列出的整数，只要找到一个合适的底。对于列出的每个例外，需要检查所有允许的底。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The finite classification includes ten million. Zero fails positivity and is absent from the list. The first three inputs have no eligible base. Equality at the square root is allowed.",
+        "correspondence": {
+          "conclusion": "An input through the endpoint satisfies the condition exactly when it belongs to the list of seventeen values.",
+          "correspondence": "The square inequality is equivalent to the integer square root bound. The digit list is read from the units place, which preserves its sum. Negating primality at every admissible base includes sums of one and the empty base range. The input restriction is positive, matching the offset and enumeration from one.",
+          "definitions": "Inputs are positive integers. Bases are natural numbers from two through the integer square root, inclusive. Digits are the ordinary base expansion and the digit sum is a natural number.",
+          "hypotheses": "For a positive integer $k$, use every integer base $b$ with $2\\le b\\le\\lfloor\\sqrt{k}\\rfloor$. These are exactly the bases in which the usual representation of $k$ has at least three digits. Write $s_b(k)$ for the sum of those digits. Call $k$ an exception if none of these sums is prime. An empty range of bases is allowed, and $1$ is not prime.",
+          "reviewer": "site-review-9CbJHzOyCe43Movh_YfpHAkntouOduhGBf4M66nnT7o",
+          "scope": "The finite classification includes ten million. Zero fails positivity and is absent from the list. The first three inputs have no eligible base. Equality at the square root is allowed.",
+          "source_statement": "The positive exceptions $k\\le 10^7$ are exactly the following seventeen integers.\n\n$$\\begin{gathered}1,2,3,4,8,16,64,114,190,204,\\\\294,366,378,390,554,1470,1650.\\end{gathered}$$"
+        },
+        "dependencies": "Natural numbers, list membership and sums, positional digits, primality, powers and order.",
+        "domains": "Inputs are positive integers. Bases are natural numbers from two through the integer square root, inclusive. Digits are the ordinary base expansion and the digit sum is a natural number.",
+        "evidence": {
+          "audit_sha256": "2005c1bd4ef161a5b3d5ddf87e06114eb80ab29d021cbc814a72e9a306eb3dc6",
+          "owner_pull_request": 1,
+          "proposal_sha256": "4651e7a5e47537624e236b450c0b6d12675438a775939585a5eed8b853b282d9"
+        },
+        "nonvacuity": "Four qualifies in its only permitted base, while five has prime digit sum two in that same base.",
+        "preparer": "site-publication-68f92467c1473982f1318797ecaa8b1296c583e5",
+        "reviewer": "site-review-9CbJHzOyCe43Movh_YfpHAkntouOduhGBf4M66nnT7o",
+        "source_sha256": "a620cd6cf47debd9e40b0bd4d0715bafc8593d3367e1c5ed4b8ce8ff3fd053b4",
+        "target_digest": "650645862843eaf266b1421169cda46a334bd43387f3a8afd85a9c5fb2cf537f"
+      },
+      "source": {
+        "authors": [
+          "Guido Avagliano",
+          "Paul G Roberts"
+        ],
+        "locator": "Guido Avagliano, OEIS A401001, revision eighteen, lines two through eight, initial list and Roberts’s bound for a possible eighteenth term.",
+        "path": "README.md",
+        "prior_credit": "Guido Avagliano listed the exceptions and gave the initial search bound. Paul G Roberts extended the search in October 2026.",
+        "revision": "68f92467c1473982f1318797ecaa8b1296c583e5",
+        "sha256": "a620cd6cf47debd9e40b0bd4d0715bafc8593d3367e1c5ed4b8ce8ff3fd053b4"
+      },
+      "state": "ready",
+      "target_digest": "650645862843eaf266b1421169cda46a334bd43387f3a8afd85a9c5fb2cf537f"
     }
   }
 }
