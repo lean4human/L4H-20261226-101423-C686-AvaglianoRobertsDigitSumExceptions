@@ -1,0 +1,133 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Natural zero is excluded from the sequence while one is in its stated domain.",
+      "clause": "positive",
+      "conclusion": "Inputs range over all natural numbers, with positivity required before testing bases. The declared proposition preserves the stated direction.",
+      "definitions": "Inputs range over all natural numbers, with positivity required before testing bases. The digit predicate is the one from the frozen source.",
+      "dependencies": "The two imports supply natural digits and primality. Inputs range over all natural numbers, with positivity required before testing bases.",
+      "hypotheses": "Inputs range over all natural numbers, with positivity required before testing bases. The admissible base and input conditions are explicit.",
+      "nonvacuity": "Natural zero is excluded from the sequence while one is in its stated domain. The separate scan confirms the displayed finite examples.",
+      "quantifiers": "Inputs range over all natural numbers, with positivity required before testing bases.",
+      "scope_and_credit": "The corresponding source clause belongs to the frozen OEIS edition. Natural zero is excluded from the sequence while one is in its stated domain.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Bases zero and one are outside the digit recurrence used in the source.",
+      "clause": "base",
+      "conclusion": "The universal quantifier ranges over natural bases, starting inclusively at two. The declared proposition preserves the stated direction.",
+      "definitions": "The universal quantifier ranges over natural bases, starting inclusively at two. The digit predicate is the one from the frozen source.",
+      "dependencies": "The two imports supply natural digits and primality. The universal quantifier ranges over natural bases, starting inclusively at two.",
+      "hypotheses": "The universal quantifier ranges over natural bases, starting inclusively at two. The admissible base and input conditions are explicit.",
+      "nonvacuity": "Bases zero and one are outside the digit recurrence used in the source. The separate scan confirms the displayed finite examples.",
+      "quantifiers": "The universal quantifier ranges over natural bases, starting inclusively at two.",
+      "scope_and_credit": "The corresponding source clause belongs to the frozen OEIS edition. Bases zero and one are outside the digit recurrence used in the source.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At input four, base two is admitted by equality and is the only checked base.",
+      "clause": "range",
+      "conclusion": "The square inequality selects exactly the bases at most the integer square root. The declared proposition preserves the stated direction.",
+      "definitions": "The square inequality selects exactly the bases at most the integer square root. The digit predicate is the one from the frozen source.",
+      "dependencies": "The two imports supply natural digits and primality. The square inequality selects exactly the bases at most the integer square root.",
+      "hypotheses": "The square inequality selects exactly the bases at most the integer square root. The admissible base and input conditions are explicit.",
+      "nonvacuity": "At input four, base two is admitted by equality and is the only checked base. The separate scan confirms the displayed finite examples.",
+      "quantifiers": "The square inequality selects exactly the bases at most the integer square root.",
+      "scope_and_credit": "The corresponding source clause belongs to the frozen OEIS edition. At input four, base two is admitted by equality and is the only checked base.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For input four in base two the reversed list has the same sum one as the written numeral.",
+      "clause": "sum",
+      "conclusion": "The list of least significant first digits is summed in the natural numbers. The declared proposition preserves the stated direction.",
+      "definitions": "The list of least significant first digits is summed in the natural numbers. The digit predicate is the one from the frozen source.",
+      "dependencies": "The two imports supply natural digits and primality. The list of least significant first digits is summed in the natural numbers.",
+      "hypotheses": "The list of least significant first digits is summed in the natural numbers. The admissible base and input conditions are explicit.",
+      "nonvacuity": "For input four in base two the reversed list has the same sum one as the written numeral. The separate scan confirms the displayed finite examples.",
+      "quantifiers": "The list of least significant first digits is summed in the natural numbers.",
+      "scope_and_credit": "The corresponding source clause belongs to the frozen OEIS edition. For input four in base two the reversed list has the same sum one as the written numeral.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At input five the base two sum is the prime two, so the universal condition fails.",
+      "clause": "exception",
+      "conclusion": "For every admitted base, primality of the digit sum is negated. The declared proposition preserves the stated direction.",
+      "definitions": "For every admitted base, primality of the digit sum is negated. The digit predicate is the one from the frozen source.",
+      "dependencies": "The two imports supply natural digits and primality. For every admitted base, primality of the digit sum is negated.",
+      "hypotheses": "For every admitted base, primality of the digit sum is negated. The admissible base and input conditions are explicit.",
+      "nonvacuity": "At input five the base two sum is the prime two, so the universal condition fails. The separate scan confirms the displayed finite examples.",
+      "quantifiers": "For every admitted base, primality of the digit sum is negated.",
+      "scope_and_credit": "The corresponding source clause belongs to the frozen OEIS edition. At input five the base two sum is the prime two, so the universal condition fails.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The positive requirement in the exception predicate and the explicit list both exclude zero.",
+      "clause": "endpoint",
+      "conclusion": "The bounded target includes the upper endpoint ten million and ranges over natural inputs. The declared proposition preserves the stated direction.",
+      "definitions": "The bounded target includes the upper endpoint ten million and ranges over natural inputs. The digit predicate is the one from the frozen source.",
+      "dependencies": "The two imports supply natural digits and primality. The bounded target includes the upper endpoint ten million and ranges over natural inputs.",
+      "hypotheses": "The bounded target includes the upper endpoint ten million and ranges over natural inputs. The admissible base and input conditions are explicit.",
+      "nonvacuity": "The positive requirement in the exception predicate and the explicit list both exclude zero. The separate scan confirms the displayed finite examples.",
+      "quantifiers": "The bounded target includes the upper endpoint ten million and ranges over natural inputs.",
+      "scope_and_credit": "The corresponding source clause belongs to the frozen OEIS edition. The positive requirement in the exception predicate and the explicit list both exclude zero.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The forward direction excludes unlisted values and the reverse direction checks every listed value.",
+      "clause": "exact",
+      "conclusion": "Each input in the bounded interval is exceptional exactly when it belongs to the displayed list. The declared proposition preserves the stated direction.",
+      "definitions": "Each input in the bounded interval is exceptional exactly when it belongs to the displayed list. The digit predicate is the one from the frozen source.",
+      "dependencies": "The two imports supply natural digits and primality. Each input in the bounded interval is exceptional exactly when it belongs to the displayed list.",
+      "hypotheses": "Each input in the bounded interval is exceptional exactly when it belongs to the displayed list. The admissible base and input conditions are explicit.",
+      "nonvacuity": "The forward direction excludes unlisted values and the reverse direction checks every listed value. The separate scan confirms the displayed finite examples.",
+      "quantifiers": "Each input in the bounded interval is exceptional exactly when it belongs to the displayed list.",
+      "scope_and_credit": "The corresponding source clause belongs to the frozen OEIS edition. The forward direction excludes unlisted values and the reverse direction checks every listed value.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The first three entries have no admissible base and four exercises exact-square inclusion.",
+      "clause": "start",
+      "conclusion": "The initial list entries are the eight source values from one through 114. The declared proposition preserves the stated direction.",
+      "definitions": "The initial list entries are the eight source values from one through 114. The digit predicate is the one from the frozen source.",
+      "dependencies": "The two imports supply natural digits and primality. The initial list entries are the eight source values from one through 114.",
+      "hypotheses": "The initial list entries are the eight source values from one through 114. The admissible base and input conditions are explicit.",
+      "nonvacuity": "The first three entries have no admissible base and four exercises exact-square inclusion. The separate scan confirms the displayed finite examples.",
+      "quantifiers": "The initial list entries are the eight source values from one through 114.",
+      "scope_and_credit": "The corresponding source clause belongs to the frozen OEIS edition. The first three entries have no admissible base and four exercises exact-square inclusion.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Every value in this block was independently retained by the full bounded scan.",
+      "clause": "middle",
+      "conclusion": "The five middle entries include 190 through 378 in source order. The declared proposition preserves the stated direction.",
+      "definitions": "The five middle entries include 190 through 378 in source order. The digit predicate is the one from the frozen source.",
+      "dependencies": "The two imports supply natural digits and primality. The five middle entries include 190 through 378 in source order.",
+      "hypotheses": "The five middle entries include 190 through 378 in source order. The admissible base and input conditions are explicit.",
+      "nonvacuity": "Every value in this block was independently retained by the full bounded scan. The separate scan confirms the displayed finite examples.",
+      "quantifiers": "The five middle entries include 190 through 378 in source order.",
+      "scope_and_credit": "The corresponding source clause belongs to the frozen OEIS edition. Every value in this block was independently retained by the full bounded scan.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The twenty-three point inventory keeps the finite observed maximum independent of the global conjecture.",
+      "clause": "end",
+      "conclusion": "The final four source entries are 390, 554, 1470 and 1650. The declared proposition preserves the stated direction.",
+      "definitions": "The final four source entries are 390, 554, 1470 and 1650. The digit predicate is the one from the frozen source.",
+      "dependencies": "The two imports supply natural digits and primality. The final four source entries are 390, 554, 1470 and 1650.",
+      "hypotheses": "The final four source entries are 390, 554, 1470 and 1650. The admissible base and input conditions are explicit.",
+      "nonvacuity": "The twenty-three point inventory keeps the finite observed maximum independent of the global conjecture. The separate scan confirms the displayed finite examples.",
+      "quantifiers": "The final four source entries are 390, 554, 1470 and 1650.",
+      "scope_and_credit": "The corresponding source clause belongs to the frozen OEIS edition. The twenty-three point inventory keeps the finite observed maximum independent of the global conjecture.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "4651e7a5e47537624e236b450c0b6d12675438a775939585a5eed8b853b282d9",
+  "repository": "lean4human/L4H-20261226-101423-C686-AvaglianoRobertsDigitSumExceptions",
+  "reviewer_operation": "site-review-9CbJHzOyCe43Movh_YfpHAkntouOduhGBf4M66nnT7o",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The printed ordered entries and the reported lower bound for an eighteenth entry specify every positive exception through ten million. A separate compiled sieve and repeated division scan tested 43121269 candidate sums and reproduced all seventeen entries. The Lean formula encodes exactly this inclusive interval and list.",
+  "source_digest": "a620cd6cf47debd9e40b0bd4d0715bafc8593d3367e1c5ed4b8ce8ff3fd053b4",
+  "target_id": "proposition"
+}
